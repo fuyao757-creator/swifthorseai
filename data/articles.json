@@ -2013,7 +2013,7 @@
     {
       "slug": "china-llm-coding-assistant-2026",
       "publishedAt": "2026-07-20",
-      "updatedAt": "2026-09-29",
+      "updatedAt": "2026-12-06",
       "tags": [
         "guide",
         "comparison",
@@ -2028,9 +2028,13 @@
         "en": "Top Code LLM China 2026: DeepSeek vs Qwen vs GLM",
         "zh-CN": "2026 中国编程大模型：DeepSeek vs Qwen vs GLM"
       },
+      "seoTitle": {
+        "en": "Top Code LLM China 2026 for Code Gen | Swift Horse",
+        "zh-CN": "2026中国编程大模型：代码生成 | Swift Horse"
+      },
       "excerpt": {
-        "en": "Top China LLM for coding in 2026—DeepSeek vs Qwen vs GLM for repos, tests, agents & API cost. POC checklist for overseas engineering teams shipping with Chinese LLMs.",
-        "zh-CN": "2026 编程向 China LLM：DeepSeek vs Qwen vs GLM，覆盖仓库、测试、Agent 与 API 成本。面向海外工程团队的 POC 清单。"
+        "en": "Top code LLM in China for code generation: start with DeepSeek-V4-Pro on repo tasks, GLM-4.7 when the model must call tools, Qwen3-Max for multimodal repos.",
+        "zh-CN": "中国编程大模型做代码生成：仓库任务先试 DeepSeek-V4-Pro，要调用工具用 GLM-4.7，多模态仓库用 Qwen3-Max。"
       },
       "sections": [
         {
@@ -2040,8 +2044,8 @@
           },
           "paragraphs": [
             {
-              "en": "For coding, Chinese LLMs often compete with ChatGPT on value: DeepSeek frequently leads public coding suites; Qwen is strong in multilingual repos and Alibaba-cloud stacks; GLM appears in enterprise IDE/agent pilots with stable function calling. Rank by your repo language mix, test harness, and output-token budget—not a single leaderboard screenshot.",
-              "zh-CN": "编程场景下，国产大模型常在性价比上与 ChatGPT 竞争：DeepSeek 公开编程评测常见领先；Qwen 适合多语言仓库与阿里云栈；GLM 常见于企业 IDE/Agent 试点且 function calling 稳。按语言组合、测试脚手架与 output 预算排序——不要只看一张榜单截图。"
+              "en": "“Top code LLM China” and “top code LLM China code gen” ask for a starting order for code generation, not a medal. DeepSeek frequently leads public coding suites; Qwen is strong in multilingual and multimodal repos; GLM appears in enterprise IDE and agent pilots with stable function calling. Rank by your repo, test harness, and output-token budget.",
+              "zh-CN": "「中国编程大模型」和代码生成问的是起步顺序，不是奖牌。DeepSeek 在公开编程评测里常见领先；Qwen 适合多语言和多模态仓库；GLM 常见于企业 IDE 与 Agent 试点，function calling 较稳。按仓库、测试脚手架和输出 token 预算排序。"
             }
           ]
         },
@@ -2115,6 +2119,16 @@
         }
       ],
       "faqs": [
+        {
+          "question": {
+            "en": "What is the top code LLM in China for code generation?",
+            "zh-CN": "中国编程大模型做代码生成，先试哪一个？"
+          },
+          "answer": {
+            "en": "Start code generation on DeepSeek-V4-Pro. Move the first test to GLM-4.7 if the model must plan steps and call tools. Use Qwen3-Max when the repo includes screenshots or design files.",
+            "zh-CN": "代码生成先从 DeepSeek-V4-Pro 开始。模型必须分步规划并调用工具时，第一轮改测 GLM-4.7。仓库里有截图或设计稿时用 Qwen3-Max。"
+          }
+        },
         {
           "question": {
             "en": "What is the best China LLM for coding in 2026?",
@@ -2630,7 +2644,7 @@
     {
       "slug": "best-chinese-llm-2026",
       "publishedAt": "2026-07-29",
-      "updatedAt": "2026-11-15",
+      "updatedAt": "2026-12-06",
       "tags": [
         "guide",
         "comparison",
@@ -2647,9 +2661,13 @@
         "en": "Best Chinese LLM 2026: DeepSeek vs Qwen vs GLM vs Kimi",
         "zh-CN": "2026最佳中国大模型：DeepSeek、Qwen、GLM、Kimi怎么选"
       },
+      "seoTitle": {
+        "en": "Best Chinese LLM Models 2026 | Swift Horse",
+        "zh-CN": "2026最佳中国大模型对比 | Swift Horse"
+      },
       "excerpt": {
-        "en": "Best Chinese LLM 2026? Match DeepSeek, Qwen, GLM or Kimi by coding, agents, long context & cost—independent shortlist for overseas teams, not a single leaderboard winner.",
-        "zh-CN": "2026最佳中国大模型？按编程、Agent、长上下文与成本在 DeepSeek/Qwen/GLM/Kimi 中匹配——面向海外团队的独立短名单，非单一榜单冠军。"
+        "en": "Best Chinese LLM models in 2026, compared: DeepSeek for coding, Qwen on Alibaba Cloud, GLM for agents, Kimi for long documents. A shortlist, not one winner.",
+        "zh-CN": "2026 最佳中国大模型对比：编程用 DeepSeek，阿里云用 Qwen，Agent 用 GLM，长文档用 Kimi。这是短名单，不是单一冠军。"
       },
       "sections": [
         {
@@ -2659,8 +2677,8 @@
           },
           "paragraphs": [
             {
-              "en": "Checked 15 November 2026: this shortlist is unchanged. There is no universal “best Chinese LLM” in 2026. DeepSeek often leads coding value POCs; Qwen fits Alibaba-cloud and multimodal stacks; GLM is common for enterprise agents; Kimi for ultra-long documents. Rank by your prompts, P95 latency, tool success, and monthly token cost—not one screenshot of a public bench. Swift Horse is an independent index.",
-              "zh-CN": "2026 年 11 月 15 日核对，短名单没有变。2026 没有单一的「最佳国产大模型」。DeepSeek 常领跑编程性价比 POC；Qwen 适合阿里云与多模态；GLM 常见于企业 Agent；Kimi 偏超长文档。按自有 prompt、P95、tool 成功率与月 token 成本排序。Swift Horse 为独立索引。"
+              "en": "Checked 6 December 2026: the best Chinese LLM models shortlist is unchanged. There is no universal best Chinese LLM in 2026. DeepSeek often leads coding value POCs; Qwen fits Alibaba-cloud and multimodal stacks; GLM is common for enterprise agents; Kimi for ultra-long documents. Rank by your prompts, P95 latency, tool success, and monthly token cost—not one screenshot of a public bench. Swift Horse is an independent index.",
+              "zh-CN": "2026 年 12 月 6 日核对，最佳中国大模型短名单没有变。2026 没有单一的最佳中国大模型。DeepSeek 常领跑编程性价比 POC；Qwen 适合阿里云与多模态；GLM 常见于企业 Agent；Kimi 偏超长文档。按自有 prompt、P95、tool 成功率与月 token 成本排序。Swift Horse 为独立索引。"
             }
           ]
         },
@@ -2699,8 +2717,8 @@
           },
           "paragraphs": [
             {
-              "en": "Coding & CI → /en/articles/china-llm-coding-assistant-2026. Agents/tools → /en/articles/china-llm-agent-tool-calling-2026. Long PDFs → Kimi path /en/articles/kimi-vs-glm-selection-guide-2026. Cost at scale → /en/articles/china-llm-api-pricing-2026. vs GPT → /en/articles/china-llm-vs-chatgpt-2026.",
-              "zh-CN": "编程 → coding-assistant；Agent → agent-tool-calling；长文档 → kimi-vs-glm；规模成本 → pricing；对比 GPT → china-llm-vs-chatgpt。"
+              "en": "Coding and code generation → /en/articles/china-llm-coding-assistant-2026. Latest DeepSeek model → /en/articles/deepseek-v4-selection-guide-2026. GLM-4.6 context and GLM-4.7 → /en/articles/glm-4-selection-guide-2026. Long PDFs → /en/articles/kimi-vs-glm-selection-guide-2026. Cost at scale → /en/articles/china-llm-api-pricing-2026.",
+              "zh-CN": "编程和代码生成 → /en/articles/china-llm-coding-assistant-2026。DeepSeek 最新模型 → /en/articles/deepseek-v4-selection-guide-2026。GLM-4.6 上下文与 GLM-4.7 → /en/articles/glm-4-selection-guide-2026。长文档 → /en/articles/kimi-vs-glm-selection-guide-2026。规模成本 → /en/articles/china-llm-api-pricing-2026。"
             }
           ]
         },
@@ -2723,8 +2741,8 @@
           },
           "paragraphs": [
             {
-              "en": "Matrix /en/articles/top-chinese-ai-models-2026 → catalog /en/models → match /en/match → global guide /en/articles/chinese-llms-global-guide-2026.",
-              "zh-CN": "矩阵 top-chinese-ai-models-2026 → 模型库 /models → 选型 /match → 全球指南 chinese-llms-global-guide-2026。"
+              "en": "Full matrix /en/articles/top-chinese-ai-models-2026. Model catalog /en/models. Writing prompt tool /en/prompts. Scenario match /en/match.",
+              "zh-CN": "完整矩阵 /en/articles/top-chinese-ai-models-2026。模型目录 /en/models。写作提示词工具 /en/prompts。场景匹配 /en/match。"
             }
           ]
         }
@@ -2738,6 +2756,16 @@
           "answer": {
             "en": "No single winner. For a first POC, this index starts coding on DeepSeek-V4-Pro (1M context in the catalog), multimodal work on Qwen3-Max, agents on GLM-4.7, and long documents or many agents on Kimi K2.6. Score your own prompts.",
             "zh-CN": "没有单一冠军。本索引的第一轮 POC：编程用 DeepSeek-V4-Pro（目录记载 100 万上下文），多模态用 Qwen3-Max，Agent 用 GLM-4.7，长文档或多 Agent 用 Kimi K2.6。用你自己的 prompt 打分。"
+          }
+        },
+        {
+          "question": {
+            "en": "What are the best Chinese LLM models in 2026?",
+            "zh-CN": "2026 最佳中国大模型有哪些？"
+          },
+          "answer": {
+            "en": "On this index the shortlist is DeepSeek-V4-Pro for coding, Qwen3-Max for Alibaba Cloud and multimodal work, GLM-4.7 for agents, and Kimi K2.6 for long documents. Score them on your own prompts.",
+            "zh-CN": "本索引的短名单是：编程用 DeepSeek-V4-Pro，阿里云和多模态用 Qwen3-Max，Agent 用 GLM-4.7，长文档用 Kimi K2.6。用你自己的 prompt 打分。"
           }
         },
         {
@@ -3271,7 +3299,7 @@
     {
       "slug": "glm-4-selection-guide-2026",
       "publishedAt": "2026-08-24",
-      "updatedAt": "2026-09-29",
+      "updatedAt": "2026-12-06",
       "tags": [
         "comparison",
         "guide",
@@ -3285,9 +3313,13 @@
         "en": "GLM-4.7 & GLM-4 Guide 2026: Zhipu China LLM for Agents",
         "zh-CN": "2026 GLM-4.7/GLM-4 指南：智谱中国大模型与企业Agent"
       },
+      "seoTitle": {
+        "en": "GLM-4.6 Context Window & GLM-4.7 | Swift Horse",
+        "zh-CN": "GLM-4.6 上下文与 GLM-4.7 | Swift Horse"
+      },
       "excerpt": {
-        "en": "GLM-4.7 and GLM-4 China LLM guide—when Zhipu beats DeepSeek, Qwen or Kimi for agents, JSON & enterprise APIs from overseas. Independent selection checklist.",
-        "zh-CN": "GLM-4.7/GLM-4 选型——Agent、JSON 与海外企业 API 场景何时选智谱而非 DeepSeek/Qwen/Kimi。独立选型清单。"
+        "en": "GLM-4.6 context length is not published on this index. The Zhipu lines listed here are GLM-4.7 and GLM-5, and their context windows are undisclosed too.",
+        "zh-CN": "本索引没有公布 GLM-4.6 的上下文长度。这里列出的智谱型号是 GLM-4.7 和 GLM-5，它们的上下文同样未公开。"
       },
       "sections": [
         {
@@ -3297,8 +3329,8 @@
           },
           "paragraphs": [
             {
-              "en": "GLM-4.x and GLM-4.7 lines from Zhipu (智谱) often appear in enterprise agent shortlists for stable function calling and structured output—not always for raw coding cost leadership. Match GLM when tool schemas, Chinese enterprise workflows, or IDE integrations matter. Compare with Kimi on long docs (/en/articles/kimi-vs-glm-selection-guide-2026) and DeepSeek on coding value (/en/articles/china-llm-coding-assistant-2026).",
-              "zh-CN": "智谱 GLM-4.x/GLM-4.7 常进企业 Agent 短名单——稳定 function calling 与结构化输出，不一定在编程性价比上领先。工具 schema、中文企业流程、IDE 集成优先时选 GLM。长文档对比 Kimi；编程性价比对比 DeepSeek。"
+              "en": "GLM-4.6 context window: this index does not list a GLM-4.6 page, and it does not publish a token number for it. The Zhipu text lines here are GLM-4.7 and GLM-5. Their context lengths are not publicly disclosed either. GLM-4.7 often appears in enterprise agent shortlists for function calling and structured output. Compare long documents on /en/articles/kimi-vs-glm-selection-guide-2026 and coding on /en/articles/china-llm-coding-assistant-2026. Published 1M windows are on /en/articles/china-llm-context-window-2026.",
+              "zh-CN": "GLM-4.6 上下文：本索引没有 GLM-4.6 页面，也不公布它的 token 数。这里的智谱文本型号是 GLM-4.7 和 GLM-5，上下文长度同样未公开。GLM-4.7 常出现在企业 Agent 短名单里，看重 function calling 和结构化输出。长文档对比见 /en/articles/kimi-vs-glm-selection-guide-2026，编程对比见 /en/articles/china-llm-coding-assistant-2026。已公开的 100 万窗口见 /en/articles/china-llm-context-window-2026。"
             }
           ]
         },
@@ -3360,6 +3392,16 @@
         }
       ],
       "faqs": [
+        {
+          "question": {
+            "en": "What is the GLM-4.6 context window?",
+            "zh-CN": "GLM-4.6 的上下文是多长？"
+          },
+          "answer": {
+            "en": "Not published here. Swift Horse has no GLM-4.6 model page. GLM-4.7 and GLM-5 are the Zhipu lines on this index, and their context lengths are undisclosed too. Do not cite a token count from this site.",
+            "zh-CN": "这里没有公布。Swift Horse 没有 GLM-4.6 模型页。本索引的智谱型号是 GLM-4.7 和 GLM-5，上下文长度同样未公开。不要从本站引用一个 token 数字。"
+          }
+        },
         {
           "question": {
             "en": "What is GLM-4.7?",
@@ -5226,7 +5268,7 @@
     {
       "slug": "deepseek-v4-selection-guide-2026",
       "publishedAt": "2026-10-03",
-      "updatedAt": "2026-10-03",
+      "updatedAt": "2026-12-06",
       "tags": [
         "guide",
         "comparison",
@@ -5242,9 +5284,13 @@
         "en": "DeepSeek V4 Guide 2026: V4-Pro vs V4-Flash vs R1",
         "zh-CN": "DeepSeek V4 选型 2026：V4-Pro、V4-Flash 与 R1"
       },
+      "seoTitle": {
+        "en": "DeepSeek Latest Model 2026: V4-Pro | Swift Horse",
+        "zh-CN": "2026 DeepSeek 最新模型：V4-Pro | Swift Horse"
+      },
       "excerpt": {
-        "en": "DeepSeek-V4-Pro is the reasoning flagship on this index: 1.6T total parameters, about 49B active, 1M context, 384K max output. V4-Flash is the smaller, faster 284B / 13B-active twin with the same context. R1 is the separate chain-of-thought model.",
-        "zh-CN": "本索引里 DeepSeek-V4-Pro 是推理旗舰：总参数 1.6 万亿、激活约 490 亿、100 万上下文、最大输出 384K。V4-Flash 是更小更快的 2840 亿 / 激活 130 亿，上下文相同。R1 是单独的思维链模型。"
+        "en": "DeepSeek’s latest model in 2026 on this index is V4-Pro: 1.6T total, about 49B active, 1M context. V4-Flash is the faster twin. No DeepSeek code license is published here.",
+        "zh-CN": "本索引里 2026 年 DeepSeek 最新模型是 V4-Pro：总参数 1.6 万亿、激活约 490 亿、100 万上下文。V4-Flash 是更快的一档。此处没有公布 DeepSeek 代码许可。"
       },
       "sections": [
         {
@@ -5254,8 +5300,8 @@
           },
           "paragraphs": [
             {
-              "en": "Pick DeepSeek-V4-Pro when the POC is hard reasoning or coding and call cost matters. Pick DeepSeek-V4-Flash when you need the same 1M-token window and 384K max output at higher request volume. Pick DeepSeek-R1 when you need a visible chain of thought for math and logic. DeepSeek-V3 remains the earlier high-value line; its parameter count and context length are not disclosed on this catalog.",
-              "zh-CN": "POC 是难推理或编程、且在意调用成本时，选 DeepSeek-V4-Pro。需要同样的 100 万 token 窗口和 384K 最大输出、但请求量更高时，选 DeepSeek-V4-Flash。需要把思维链展示出来做数学和逻辑时，选 DeepSeek-R1。DeepSeek-V3 仍是更早的高性价比系列；本目录未公开它的参数量和上下文长度。"
+              "en": "The latest DeepSeek model on this index in 2026 is DeepSeek-V4-Pro. Pick it when the POC is hard reasoning or coding and call cost matters. Pick DeepSeek-V4-Flash when you need the same 1M-token window and 384K max output at higher request volume. Pick DeepSeek-R1 when you need a visible chain of thought for math and logic. DeepSeek-V3 remains the earlier high-value line; its parameter count and context length are not disclosed on this catalog.",
+              "zh-CN": "本索引里 2026 年 DeepSeek 最新模型是 DeepSeek-V4-Pro。POC 是难推理或编程、且在意调用成本时选它。需要同样的 100 万 token 窗口和 384K 最大输出、但请求量更高时，选 DeepSeek-V4-Flash。需要把思维链展示出来做数学和逻辑时，选 DeepSeek-R1。DeepSeek-V3 仍是更早的高性价比系列；本目录未公开它的参数量和上下文长度。"
             }
           ]
         },
@@ -5277,6 +5323,18 @@
         },
         {
           "heading": {
+            "en": "DeepSeek license and code",
+            "zh-CN": "DeepSeek 许可与代码"
+          },
+          "paragraphs": [
+            {
+              "en": "This catalog does not publish a software license for DeepSeek-V4-Pro, V4-Flash, V3, or R1. It does not say MIT, Apache, or a custom grant. API calls follow DeepSeek’s own terms. Before you copy model code or weights into a product, read the license on DeepSeek’s site. A writing interface for prompts is /en/prompts. Code-generation order is /en/articles/china-llm-coding-assistant-2026.",
+              "zh-CN": "本目录没有公布 DeepSeek-V4-Pro、V4-Flash、V3 或 R1 的软件许可，也没有写成 MIT、Apache 或自定义授权。API 调用以深度求索自己的条款为准。把模型代码或权重放进产品之前，先读深度求索网站上的许可。写作提示词界面在 /en/prompts。代码生成的起步顺序见 /en/articles/china-llm-coding-assistant-2026。"
+            }
+          ]
+        },
+        {
+          "heading": {
             "en": "A one-hour bake-off",
             "zh-CN": "一小时对照"
           },
@@ -5289,6 +5347,26 @@
         }
       ],
       "faqs": [
+        {
+          "question": {
+            "en": "What is the latest DeepSeek model in 2026?",
+            "zh-CN": "2026 年 DeepSeek 最新模型是哪个？"
+          },
+          "answer": {
+            "en": "On this index it is DeepSeek-V4-Pro: 1.6T total parameters, about 49B active, 1M context, 384K max output. V4-Flash is the faster, smaller twin. R1 is the separate chain-of-thought model.",
+            "zh-CN": "本索引上是 DeepSeek-V4-Pro：总参数 1.6 万亿，激活约 490 亿，100 万上下文，最大输出 384K。V4-Flash 是更快、更小的一档。R1 是单独的思维链模型。"
+          }
+        },
+        {
+          "question": {
+            "en": "What is the DeepSeek license for LLM code?",
+            "zh-CN": "DeepSeek 的代码许可是什么？"
+          },
+          "answer": {
+            "en": "Not published on Swift Horse. Do not treat V4-Pro, V4-Flash, V3, or R1 as MIT or Apache based on this page. Check DeepSeek’s own license before copying code or weights.",
+            "zh-CN": "Swift Horse 没有公布。不要根据本页把 V4-Pro、V4-Flash、V3 或 R1 当成 MIT 或 Apache。复制代码或权重前，以深度求索自己的许可为准。"
+          }
+        },
         {
           "question": {
             "en": "What is DeepSeek-V4-Pro?",
@@ -5441,7 +5519,7 @@
     {
       "slug": "china-llm-context-window-2026",
       "publishedAt": "2026-10-03",
-      "updatedAt": "2026-10-03",
+      "updatedAt": "2026-12-06",
       "tags": [
         "guide",
         "comparison"
@@ -5456,9 +5534,13 @@
         "en": "Chinese LLM Context Window 2026: Who Publishes 1M Tokens",
         "zh-CN": "中国大模型上下文 2026：谁公开了 100 万 tokens"
       },
+      "seoTitle": {
+        "en": "GLM-4.6 Context & 1M Token Windows | Swift Horse",
+        "zh-CN": "GLM-4.6 上下文与 100 万窗口 | Swift Horse"
+      },
       "excerpt": {
-        "en": "On this index, four pages publish a 1M-token context: DeepSeek-V4-Pro, DeepSeek-V4-Flash, Qwen-Long, and Qwen3.7-Max. Qwen3-Max, GLM-4.7, and Kimi K2.6 do not. Quote only the published figure.",
-        "zh-CN": "本索引里有四页公开了 100 万 token 上下文：DeepSeek-V4-Pro、DeepSeek-V4-Flash、Qwen-Long、Qwen3.7-Max。Qwen3-Max、GLM-4.7、Kimi K2.6 没有。只引用已公开的数字。"
+        "en": "GLM-4.6 context is not on this index. Published 1M-token windows: DeepSeek-V4-Pro, DeepSeek-V4-Flash, Qwen-Long, and Qwen3.7-Max. GLM-4.7 is undisclosed.",
+        "zh-CN": "本索引没有 GLM-4.6 的上下文。已公开 100 万 token 的是 DeepSeek-V4-Pro、DeepSeek-V4-Flash、Qwen-Long、Qwen3.7-Max。GLM-4.7 未公开。"
       },
       "sections": [
         {
@@ -5480,8 +5562,8 @@
           },
           "paragraphs": [
             {
-              "en": "Published 1M: /en/models/deepseek-v4-pro, /en/models/deepseek-v4-flash, /en/models/qwen-long, /en/models/qwen3-7-max. Undisclosed on this index: Qwen3-Max, Qwen-Plus / Qwen-Flash, GLM-4.7, GLM-5, Kimi K2.6, DeepSeek-V3, and DeepSeek-R1. Undisclosed does not mean short. It means this index will not assign a number.",
-              "zh-CN": "已公开 100 万：/zh-CN/models/deepseek-v4-pro、/zh-CN/models/deepseek-v4-flash、/zh-CN/models/qwen-long、/zh-CN/models/qwen3-7-max。本索引未公开：Qwen3-Max、Qwen-Plus / Qwen-Flash、GLM-4.7、GLM-5、Kimi K2.6、DeepSeek-V3、DeepSeek-R1。未公开不等于短。它的意思是本索引不给这些型号填数字。"
+              "en": "GLM-4.6 context: this index has no GLM-4.6 page and will not assign it a token count. GLM-4.7 and GLM-5 are also undisclosed. Published 1M: /en/models/deepseek-v4-pro, /en/models/deepseek-v4-flash, /en/models/qwen-long, /en/models/qwen3-7-max. Also undisclosed: Qwen3-Max, Qwen-Plus / Qwen-Flash, Kimi K2.6, DeepSeek-V3, and DeepSeek-R1. Undisclosed does not mean short.",
+              "zh-CN": "GLM-4.6 上下文：本索引没有 GLM-4.6 页面，也不会给它填 token 数。GLM-4.7 和 GLM-5 同样未公开。已公开 100 万：/en/models/deepseek-v4-pro、/en/models/deepseek-v4-flash、/en/models/qwen-long、/en/models/qwen3-7-max。同样未公开：Qwen3-Max、Qwen-Plus / Qwen-Flash、Kimi K2.6、DeepSeek-V3、DeepSeek-R1。未公开不等于短。"
             },
             {
               "en": "Max output is a different field. Only the two DeepSeek V4 pages above publish 384K maximum output. Do not copy that number onto Qwen or Kimi.",
@@ -5503,6 +5585,16 @@
         }
       ],
       "faqs": [
+        {
+          "question": {
+            "en": "What is the GLM-4.6 context window?",
+            "zh-CN": "GLM-4.6 的上下文窗口是多少？"
+          },
+          "answer": {
+            "en": "Not on this index. There is no GLM-4.6 page, and GLM-4.7’s context length is undisclosed here. The published 1M-token pages are DeepSeek-V4-Pro, DeepSeek-V4-Flash, Qwen-Long, and Qwen3.7-Max.",
+            "zh-CN": "本索引没有。这里没有 GLM-4.6 页面，GLM-4.7 的上下文也未公开。已公开 100 万 token 的是 DeepSeek-V4-Pro、DeepSeek-V4-Flash、Qwen-Long 和 Qwen3.7-Max。"
+          }
+        },
         {
           "question": {
             "en": "Which Chinese LLMs have a 1 million token context?",

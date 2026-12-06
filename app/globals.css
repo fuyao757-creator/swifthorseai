@@ -1272,6 +1272,18 @@
     @apply mt-3 text-base leading-[1.85] text-ink-muted dark:text-slate-400;
   }
 
+  .article-inline-link {
+    @apply font-medium text-jade underline decoration-jade/40 underline-offset-2 hover:decoration-jade dark:text-tech-cyan;
+  }
+
+  .article-continue {
+    @apply mt-6 rounded-xl border border-slate-200/70 bg-white/70 p-4 dark:border-white/10 dark:bg-white/[0.03];
+  }
+
+  .article-continue-list {
+    @apply mt-3 grid gap-2 sm:grid-cols-3;
+  }
+
   .article-faq-item {
     @apply mt-6;
   }

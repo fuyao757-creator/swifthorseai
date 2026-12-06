@@ -16,8 +16,19 @@ const staticPaths = [
 ];
 
 /** Stable dates so every deploy does not mark the whole sitemap as changed. */
-const HOME_UPDATED = new Date("2026-09-29");
+const HOME_UPDATED = new Date("2026-12-06");
 const CATALOG_UPDATED = new Date("2026-09-05");
+const BOOSTED_UPDATED = new Date("2026-12-06");
+
+const BOOSTED_PATHS = new Set(["", "/models", "/prompts"]);
+const BOOSTED_ARTICLES = new Set([
+  "best-chinese-llm-2026",
+  "china-llm-coding-assistant-2026",
+  "deepseek-v4-selection-guide-2026",
+  "glm-4-selection-guide-2026",
+  "china-llm-context-window-2026",
+  "top-chinese-ai-models-2026",
+]);
 
 function modelLastModified(id: string): Date {
   if (id === "glm-4-7" || id === "glm-4v" || id === "glm-5") return HOME_UPDATED;
@@ -33,9 +44,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const path of staticPaths) {
       entries.push({
         url: `${BASE_URL}/${locale}${path}`,
-        lastModified: path === "" ? HOME_UPDATED : CATALOG_UPDATED,
+        lastModified: BOOSTED_PATHS.has(path) ? BOOSTED_UPDATED : CATALOG_UPDATED,
         changeFrequency: path === "" ? "weekly" : "monthly",
-        priority: path === "" ? 1 : 0.8,
+        priority: path === "" ? 1 : BOOSTED_PATHS.has(path) ? 0.9 : 0.8,
       });
     }
 
@@ -49,11 +60,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
 
     for (const article of articles) {
+      const boosted = BOOSTED_ARTICLES.has(article.slug);
       entries.push({
         url: `${BASE_URL}/${locale}/articles/${article.slug}`,
-        lastModified: new Date(article.updatedAt ?? article.publishedAt),
+        lastModified: boosted
+          ? BOOSTED_UPDATED
+          : new Date(article.updatedAt ?? article.publishedAt),
         changeFrequency: "monthly",
-        priority: 0.75,
+        priority: boosted ? 0.95 : 0.75,
       });
     }
   }

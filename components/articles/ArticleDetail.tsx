@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import type { Locale } from "@/lib/i18n";
 import type { Dictionary } from "@/lib/dictionary";
 import type { LocalizedArticle } from "@/lib/articles";
@@ -7,6 +8,31 @@ import { buildMatchUrl, buildPromptsUrl } from "@/lib/model-workflow";
 import { getRelatedGuideSlugs } from "@/lib/featured-guides";
 import { getArticleBySlug } from "@/lib/articles";
 import { getLocalizedValue } from "@/lib/i18n";
+
+function linkifyParagraph(paragraph: string, locale: Locale): ReactNode {
+  const re = /\/(?:en|zh-CN)\/[a-z0-9-]+(?:\/[a-z0-9-]+)*/g;
+  const nodes: ReactNode[] = [];
+  let cursor = 0;
+  let index = 0;
+  let match: RegExpExecArray | null;
+  while ((match = re.exec(paragraph)) !== null) {
+    const path = match[0];
+    const start = match.index;
+    if (start > cursor) nodes.push(paragraph.slice(cursor, start));
+    const href = path.replace(/^\/(?:en|zh-CN)/, `/${locale}`);
+    const label = path.replace(/^\/(?:en|zh-CN)/, "") || path;
+    nodes.push(
+      <Link key={`${path}-${index}`} href={href} className="article-inline-link">
+        {label}
+      </Link>
+    );
+    cursor = start + path.length;
+    index += 1;
+  }
+  if (nodes.length === 0) return paragraph;
+  if (cursor < paragraph.length) nodes.push(paragraph.slice(cursor));
+  return nodes;
+}
 
 export function ArticleDetail({
   article,
@@ -49,9 +75,26 @@ export function ArticleDetail({
             )}
             {section.paragraphs.map((paragraph, j) => (
               <p key={j} className="article-paragraph">
-                {paragraph}
+                {linkifyParagraph(paragraph, locale)}
               </p>
             ))}
+            {i === 0 && relatedGuides.length > 0 && (
+              <nav className="article-continue" aria-label={dict.landing.guideLinksTitle}>
+                <p className="mono-label">{dict.landing.guideLinksTitle}</p>
+                <ul className="article-continue-list">
+                  {relatedGuides.slice(0, 3).map((g) => (
+                    <li key={g.slug}>
+                      <Link
+                        href={`/${locale}/articles/${g.slug}`}
+                        className="article-related-link"
+                      >
+                        {g.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
           </section>
         ))}
 
@@ -81,24 +124,6 @@ export function ArticleDetail({
                   >
                     {m.name}
                     <span className="article-related-vendor">{m.companyName}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-
-        {relatedGuides.length > 0 && (
-          <div className="article-aside-block">
-            <p className="mono-label">{dict.landing.guideLinksTitle}</p>
-            <ul className="article-related-list">
-              {relatedGuides.map((g) => (
-                <li key={g.slug}>
-                  <Link
-                    href={`/${locale}/articles/${g.slug}`}
-                    className="article-related-link"
-                  >
-                    {g.title}
                   </Link>
                 </li>
               ))}

@@ -20,6 +20,8 @@ export type Article = {
   tags: string[];
   relatedModelIds?: string[];
   title: LocalizedString;
+  /** Short title for the search result. Falls back to `title`. */
+  seoTitle?: LocalizedString;
   excerpt: LocalizedString;
   sections: ArticleSection[];
   faqs?: ArticleFaq[];
@@ -48,6 +50,9 @@ export function localizeArticle(article: Article, locale: Locale) {
     tags: article.tags,
     relatedModelIds: article.relatedModelIds,
     title: getLocalizedValue(article.title, locale),
+    seoTitle: article.seoTitle
+      ? getLocalizedValue(article.seoTitle, locale)
+      : undefined,
     excerpt: getLocalizedValue(article.excerpt, locale),
     sections: article.sections.map((section) => ({
       heading: section.heading

@@ -46,8 +46,8 @@
     "other": "Other"
   },
   "landing": {
-    "metaTitle": "Best Chinese LLMs 2026: DeepSeek, Qwen, GLM, Kimi",
-    "metaDescription": "Best Chinese LLM in 2026: coding DeepSeek, agents GLM, long documents Kimi, Alibaba Cloud Qwen. GLM API overseas, DeepSeek API overseas, and top CUDA LLM China notes.",
+    "metaTitle": "Chinese LLM Index 2026: DeepSeek, Qwen, GLM",
+    "metaDescription": "Chinese LLM index for 2026. Compare DeepSeek, Qwen, GLM, and Kimi, then open the best Chinese LLM models shortlist for coding, agents, and long documents.",
     "badge": "Independent index · Global view",
     "heroCode": "SWIFT HORSE · ATLAS v2",
     "heroLead": "Compare",
@@ -55,31 +55,31 @@
     "heroTail": "2026",
     "heroTitleSecond": "",
     "heroSubtitle": "Independent China LLM index for global teams—DeepSeek, Qwen, Kimi, and GLM specs, selection guides, and API notes.",
-    "heroQueryIntro": "Updated 15 Nov 2026. No single Chinese LLM winner.",
+    "heroQueryIntro": "Updated 6 Dec 2026. No single Chinese LLM winner.",
     "heroQueryLinks": [
       {
-        "label": "Best Chinese LLM",
+        "label": "Best Chinese LLM models",
         "href": "/articles/best-chinese-llm-2026",
         "pick": "DeepSeek for coding",
         "detail": "Qwen on Alibaba Cloud, GLM for agents, Kimi for long documents"
       },
       {
-        "label": "GLM API overseas",
-        "href": "/articles/glm-api-overseas-quickstart-2026",
-        "pick": "Zhipu GLM-4.7",
-        "detail": "OpenAI-compatible first call in about 10 minutes"
+        "label": "GLM-4.6 context",
+        "href": "/articles/glm-4-selection-guide-2026",
+        "pick": "Not published here",
+        "detail": "GLM-4.7 and GLM-5 are the Zhipu lines on this index"
       },
       {
-        "label": "Top CUDA LLM China",
-        "href": "/articles/top-cuda-chinese-llm-2026",
-        "pick": "DeepSeek-V4-Pro, 49B active",
-        "detail": "Published active parameters, not a speed chart"
+        "label": "Top code LLM China",
+        "href": "/articles/china-llm-coding-assistant-2026",
+        "pick": "DeepSeek for code gen",
+        "detail": "GLM-4.7 when the model must call tools"
       },
       {
-        "label": "DeepSeek API overseas",
-        "href": "/articles/deepseek-api-overseas-quickstart-2026",
-        "pick": "api.deepseek.com",
-        "detail": "OpenAI-compatible base URL, one-hour proof of concept"
+        "label": "DeepSeek latest model 2026",
+        "href": "/articles/deepseek-v4-selection-guide-2026",
+        "pick": "V4-Pro",
+        "detail": "1.6T total, 49B active, 1M context in this catalog"
       }
     ],
     "heroVideoLabel": "Swift Horse brand motion",
@@ -148,6 +148,8 @@
     }
   },
   "catalog": {
+    "metaTitle": "Chinese AI Models Catalog 2026 | Swift Horse",
+    "metaDescription": "Catalog of Chinese AI models: DeepSeek, Qwen, GLM, Kimi, and others. Open a card for public specs, context window, and typical uses.",
     "browseByVendor": "By provider",
     "browseByScenario": "By use case",
     "scenarioEyebrow": "USE CASES",
@@ -383,6 +385,8 @@
   "promptTool": {
     "pageTitle": "Prompt optimizer",
     "pageSubtitle": "Already have a draft? Use the optimizer. Starting from scratch? Use the chat builder—two workflows that complement each other.",
+    "seoTitle": "DeepSeek Writing Prompt Tool | Swift Horse",
+    "seoDescription": "Writing prompt UI for DeepSeek and other Chinese LLMs. Paste a draft to optimize it, or build a prompt in chat, then run it on your own model.",
     "badge": "PROMPT · OPTIMIZE",
     "disclaimer": "Demo tool only. Generated prompts are for reference—adjust for your real use case.",
     "disclaimerApi": "Optimization and chat run via a server-side AI model API. Do not submit sensitive or confidential data.",

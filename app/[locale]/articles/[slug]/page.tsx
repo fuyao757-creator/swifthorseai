@@ -39,7 +39,7 @@ export async function generateMetadata({
   return buildPageMetadata({
     locale,
     path,
-    title: `${localized.title} - ${dict.siteName}`,
+    title: localized.seoTitle ?? `${localized.title} - ${dict.siteName}`,
     description: localized.excerpt,
     openGraphType: "article",
   });

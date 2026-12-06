@@ -15,8 +15,8 @@ export async function generateMetadata({
   return buildPageMetadata({
     locale,
     path: "/prompts",
-    title: `${dict.promptTool.pageTitle} - ${dict.siteName}`,
-    description: dict.promptTool.pageSubtitle,
+    title: dict.promptTool.seoTitle,
+    description: dict.promptTool.seoDescription,
   });
 }
 

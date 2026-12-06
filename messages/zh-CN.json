@@ -46,8 +46,8 @@
     "other": "其他"
   },
   "landing": {
-    "metaTitle": "2026最佳中国大模型：DeepSeek、Qwen、GLM、Kimi",
-    "metaDescription": "2026最佳中国大模型：编程 DeepSeek，Agent 用 GLM，长文档 Kimi，阿里云 Qwen。含 GLM API 海外接入、DeepSeek API 海外接入，以及中国 CUDA 大模型的激活参数。",
+    "metaTitle": "中国 AI 模型索引 2026：DeepSeek、Qwen、GLM",
+    "metaDescription": "中国 AI 模型索引：对比 DeepSeek、Qwen、GLM、Kimi。编程、Agent 和长文档分别看哪一家，打开最佳中国大模型短名单。",
     "badge": "独立索引 · 全球视野",
     "heroCode": "SWIFT HORSE · ATLAS v2",
     "heroLead": "对比",
@@ -55,7 +55,7 @@
     "heroTail": "2026",
     "heroTitleSecond": "",
     "heroSubtitle": "面向全球团队的中国大模型（China LLM）独立索引：DeepSeek、Qwen、Kimi、GLM 的公开规格、选型指南与 API 说明。",
-    "heroQueryIntro": "2026 年 11 月 15 日核对。没有单一的中国大模型冠军。",
+    "heroQueryIntro": "2026 年 12 月 6 日核对。没有单一的中国大模型冠军。",
     "heroQueryLinks": [
       {
         "label": "最佳中国大模型",
@@ -64,22 +64,22 @@
         "detail": "阿里云用 Qwen，Agent 用 GLM，长文档用 Kimi"
       },
       {
-        "label": "GLM API 海外接入",
-        "href": "/articles/glm-api-overseas-quickstart-2026",
-        "pick": "智谱 GLM-4.7",
-        "detail": "OpenAI 兼容，大约 10 分钟发出第一次请求"
+        "label": "GLM-4.6 上下文",
+        "href": "/articles/glm-4-selection-guide-2026",
+        "pick": "本索引未公布",
+        "detail": "这里的智谱型号是 GLM-4.7 和 GLM-5"
       },
       {
-        "label": "中国 CUDA 大模型",
-        "href": "/articles/top-cuda-chinese-llm-2026",
-        "pick": "DeepSeek-V4-Pro，激活 490 亿",
-        "detail": "看已公开的激活参数，不是速度榜"
+        "label": "中国编程大模型",
+        "href": "/articles/china-llm-coding-assistant-2026",
+        "pick": "代码生成先试 DeepSeek",
+        "detail": "要调用工具时改测 GLM-4.7"
       },
       {
-        "label": "DeepSeek API 海外接入",
-        "href": "/articles/deepseek-api-overseas-quickstart-2026",
-        "pick": "api.deepseek.com",
-        "detail": "OpenAI 兼容 base URL，一小时跑通"
+        "label": "DeepSeek 最新模型 2026",
+        "href": "/articles/deepseek-v4-selection-guide-2026",
+        "pick": "V4-Pro",
+        "detail": "目录记载总参数 1.6 万亿、激活约 490 亿、100 万上下文"
       }
     ],
     "heroVideoLabel": "Swift Horse 奔腾意象",
@@ -148,6 +148,8 @@
     }
   },
   "catalog": {
+    "metaTitle": "中国 AI 模型目录 2026 | Swift Horse",
+    "metaDescription": "中国 AI 模型目录：DeepSeek、Qwen、GLM、Kimi 等。打开卡片查看公开规格、上下文和典型用途。",
     "browseByVendor": "按厂商",
     "browseByScenario": "按应用场景",
     "scenarioEyebrow": "场景分类",
@@ -383,6 +385,8 @@
   "promptTool": {
     "pageTitle": "提示词优化",
     "pageSubtitle": "已有提示词？用优化器快速改进；还没想好？用对话生成从零构建——两种方式互补，覆盖不同使用习惯",
+    "seoTitle": "DeepSeek 写作提示词工具 | Swift Horse",
+    "seoDescription": "面向 DeepSeek 等中国 AI 模型的写作提示词界面。粘贴草稿即可优化，或用对话从零写一条提示词，再拿到你自己的模型上跑。",
     "badge": "PROMPT · OPTIMIZE",
     "disclaimer": "本工具为演示版本，生成的提示词仅供参考，建议根据实际需求调整。",
     "disclaimerApi": "优化对话仅供参考，请勿提交敏感或机密信息。",

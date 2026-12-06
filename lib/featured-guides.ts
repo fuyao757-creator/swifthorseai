@@ -1,14 +1,44 @@
 import { getArticles } from "./articles";
 
-/** Homepage strip — queries with impressions and no clicks in Search Console. */
+/** Homepage strip — queries that already get impressions in Search Console. */
 export const HOMEPAGE_GUIDE_SLUGS = [
   "best-chinese-llm-2026",
-  "glm-api-overseas-quickstart-2026",
-  "top-cuda-chinese-llm-2026",
   "glm-4-selection-guide-2026",
-  "deepseek-api-overseas-quickstart-2026",
+  "china-llm-coding-assistant-2026",
+  "deepseek-v4-selection-guide-2026",
+  "china-llm-context-window-2026",
   "top-chinese-ai-models-2026",
 ] as const;
+
+/** Second click from the pages Google already shows. */
+const NEXT_BY_SLUG: Record<string, readonly string[]> = {
+  "best-chinese-llm-2026": [
+    "china-llm-coding-assistant-2026",
+    "deepseek-v4-selection-guide-2026",
+    "glm-4-selection-guide-2026",
+    "top-chinese-ai-models-2026",
+  ],
+  "china-llm-coding-assistant-2026": [
+    "deepseek-v4-selection-guide-2026",
+    "best-chinese-llm-2026",
+    "glm-4-selection-guide-2026",
+  ],
+  "deepseek-v4-selection-guide-2026": [
+    "china-llm-coding-assistant-2026",
+    "best-chinese-llm-2026",
+    "deepseek-api-overseas-quickstart-2026",
+  ],
+  "glm-4-selection-guide-2026": [
+    "china-llm-context-window-2026",
+    "best-chinese-llm-2026",
+    "glm-api-overseas-quickstart-2026",
+  ],
+  "china-llm-context-window-2026": [
+    "glm-4-selection-guide-2026",
+    "deepseek-v4-selection-guide-2026",
+    "best-chinese-llm-2026",
+  ],
+};
 
 export const MATCH_PAGE_GUIDE_SLUGS = [
   "best-chinese-llm-2026",
@@ -20,11 +50,11 @@ export const MATCH_PAGE_GUIDE_SLUGS = [
 /** Hub pages that should receive internal links from other articles. */
 const RELATED_PRIORITY_SLUGS = [
   "best-chinese-llm-2026",
-  "glm-api-overseas-quickstart-2026",
-  "top-cuda-chinese-llm-2026",
+  "china-llm-coding-assistant-2026",
+  "deepseek-v4-selection-guide-2026",
   "glm-4-selection-guide-2026",
-  "deepseek-api-overseas-quickstart-2026",
-  "access-china-llm-api-overseas",
+  "china-llm-context-window-2026",
+  "top-chinese-ai-models-2026",
 ] as const;
 
 const RELATED_GUIDE_POOL = [
@@ -83,7 +113,16 @@ export function getRelatedGuideSlugs(currentSlug: string, limit = 4): string[] {
     (slug) => slug !== currentSlug && !prioritySet.has(slug)
   );
   const priority = RELATED_PRIORITY_SLUGS.filter((slug) => slug !== currentSlug);
-  return [...priority, ...rest].slice(0, limit);
+  const pinned = NEXT_BY_SLUG[currentSlug] ?? [];
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const slug of [...pinned, ...priority, ...rest]) {
+    if (slug === currentSlug || seen.has(slug)) continue;
+    seen.add(slug);
+    out.push(slug);
+    if (out.length >= limit) break;
+  }
+  return out;
 }
 
 /** Guides that list this model — used on model detail pages. */

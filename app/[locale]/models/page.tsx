@@ -16,8 +16,8 @@ export async function generateMetadata({
   return buildPageMetadata({
     locale,
     path: "/models",
-    title: `${dict.nav.models} - ${dict.siteName}`,
-    description: dict.tagline,
+    title: dict.catalog.metaTitle,
+    description: dict.catalog.metaDescription,
   });
 }
 
